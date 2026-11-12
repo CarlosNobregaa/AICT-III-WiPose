@@ -1,0 +1,13 @@
+# dataset e caches (2,6 GB + ~1 GB)
+Wi-Pose/
+*.rar
+*.npz
+
+# saídas do treino
+Modelos_CSIFormer/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
