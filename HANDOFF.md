@@ -82,11 +82,9 @@ O código que o Gemini gerou (`legado/CSI_Former3_v2.ipynb`) não aprendia: clas
 
 ## Próximos passos
 
-0. **Subir este repositório para o GitHub** (privado, nome `AICT-III-WiPose`). Ficou pendente em 12/11/2026 por dois motivos:
-   - o token do `gh` nesta máquina expirou, então é preciso rodar `gh auth login -h github.com -p https -w`;
-   - a rede em uso bloqueava o GitHub ("Não há rota para o host"; parecia Wi-Fi institucional).
-
-   Depois do login, numa rede liberada: `gh repo create AICT-III-WiPose --private --source . --push`.
+0. ~~Subir para o GitHub~~ **Feito em 12/11/2026:** https://github.com/CarlosNobregaa/AICT-III-WiPose (privado). Em outra máquina:
+   - `git clone https://github.com/CarlosNobregaa/AICT-III-WiPose.git`
+   - O dataset não está no repositório. Baixe o `Wi-Pose.rar` (GitHub `NjtechCVLab/Wi-PoseDataset`) e extraia com `unrar x` para `Wi-Pose/` na raiz.
 1. **Rodar o v3 numa GPU** (PC de casa ou do professor).
    - A primeira época imprime o tempo. Estimativa: aprox. 2 h para 50 épocas com 12 camadas.
    - Se estiver lento, use `N_CAMADAS = 8` ou `4` (o artigo compara essas quantidades).
