@@ -93,6 +93,12 @@ O código que o Gemini gerou (`legado/CSI_Former3_v2.ipynb`) não aprendia: clas
 - Matriz de confusão: as confusões são entre ações parecidas num instante de 50 ms (run/walk/jump, sitdown/standup, pull/push). Detalhes em `docs/resultados.md`.
 - **Não validado:** caminho AMP fp16 sem CUDA Graph com o modelo completo; LR original do artigo (5e-3); Performer.
 
+## Melhorias sobre o artigo (29/11/2026)
+
+Branch `experimentos-melhorias`. O modelo de `scripts/experimento.py` (janela de 9 frames, entrada linear, regularização e suavização causal) chegou a **PCK@5 0,6952** e **86,4%** de acurácia no teste, com uma semente. Validação = repetição 8; o teste foi avaliado uma vez. Documento: `docs/melhorias.md`. Pesos e previsões só no PC Windows (`Modelos_CSIFormer/exp/`).
+
+Pendências: mais sementes, separar o efeito da janela e da entrada linear, janelas maiores e avaliação deixando blocos inteiros fora do treino. O notebook v3 continua sendo a reprodução do artigo e não inclui essas mudanças.
+
 ## Próximos passos
 
 1. **Apresentar ao professor** `docs/resultados.md` (bugs do v2, divergências do artigo, resultados e figuras).
